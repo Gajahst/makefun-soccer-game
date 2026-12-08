@@ -1,0 +1,15 @@
+/* Golden Boot Shootout — page frame: a dark stadium wall behind the canvas. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; background: #0a142e;
+  background-image: radial-gradient(ellipse at 50% -10%, #26355e 0%, #0a142e 60%);
+  display: flex; align-items: center; justify-content: center;
+  font-family: Arial, Helvetica, sans-serif; color: #fff6dd;
+}
+#wrap { width: min(98vw, 1280px); padding: 14px 0 8px; }
+canvas {
+  width: 100%; height: auto; display: block; border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6), 0 0 0 3px rgba(246, 180, 28, 0.35);
+  background: #35913d; cursor: crosshair;
+}
+#hint { text-align: center; font-size: 14px; opacity: 0.85; margin: 10px 0 2px; }
